@@ -1,3 +1,4 @@
+[[Home]]
 [[Frequently Asked Questions|FAQ]]
 ***
 [[Exploring RISCOSS platform]]
