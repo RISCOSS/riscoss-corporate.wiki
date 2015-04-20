@@ -11,4 +11,6 @@ RISCOSS will deliver a decision-making management platform integrated in a busin
 ## User
 
 ## Developer
+[[How to build RISCOSS platform]]
+[[How to deploy RISCOSS platform]]
 
