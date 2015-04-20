@@ -1,5 +1,8 @@
+img  {
+    float: right;
+}
 [[images/logo_riscoss_DSP.png]]
-<div style="text-align:center"><img src ="images/logo_riscoss_DSP.png" /></div>
+<div><img src ="images/logo_riscoss_DSP.png" /></div>
 # Introduction
 
 The [RISCOSS project](http://www.riscoss.eu) will offer novel risk identification, management and mitigation tools and methods for community-based and industry-supported OSS development. 
