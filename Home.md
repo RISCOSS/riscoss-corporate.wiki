@@ -1,4 +1,4 @@
-![](http://www.riscoss.eu/bin/download/Download/Software/logo_riscoss_DSP.png)
+![](images/RISCOSSmodels.png)
 # Introduction
 
 The [RISCOSS project](http://www.riscoss.eu) will offer novel risk identification, management and mitigation tools and methods for community-based and industry-supported OSS development. 
