@@ -6,8 +6,8 @@ The project structure reflects the structure of the RISCOSS Platform architectur
 * **riscoss-platform-jsmile** is a wrapper around the proprietary jSmile project which is used by the riscoss-platform-analyser.
 
 There is other code related repositories to be visited in order to have the complete code for the platform:
-* **riscoss-analyser** contains the Risk Analysis Engine (RAE)
-* **riscoss-data-collector** contains all the Risk Data Collectors that can be plugged into the platform
+* **[riscoss-analyser](https://github.com/RISCOSS/riscoss-analyser)** contains the Risk Analysis Engine (RAE)
+* **[riscoss-data-collector](https://github.com/RISCOSS/riscoss-data-collector)** contains all the Risk Data Collectors that can be plugged into the platform
 
 ## Documenting
 For the documentation, we use the Wiki provided by github for this respository. You can:
