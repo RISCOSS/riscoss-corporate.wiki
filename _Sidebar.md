@@ -1,6 +1,6 @@
 [[Frequently Asked Questions|FAQ]]
 ***
-[[RISCOSS Architecture]]
-[[How to build RISCOSS platform]]
+[[RISCOSS Architecture]]<br>
+[[How to build RISCOSS platform]]<br>
 [[How to deploy RISCOSS platform]]
 ***
