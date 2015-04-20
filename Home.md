@@ -1,4 +1,4 @@
-[[images/logo_riscoss_DSP.png]]
+(Right-aligned image)[[images/logo_riscoss_DSP.png]]
 # Introduction
 
 The [RISCOSS project](http://www.riscoss.eu) will offer novel risk identification, management and mitigation tools and methods for community-based and industry-supported OSS development. 
