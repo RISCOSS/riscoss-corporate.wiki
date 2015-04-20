@@ -22,6 +22,8 @@ This repository contains a folder named `images`, where you can add the images y
 
 For using these images in the Wiki pages, you need to use a sentence like:
 
-`[[wiki/images/logo_riscoss_DSP.png]]` for references in the wiki pages
-or 
+`[[wiki/images/logo_riscoss_DSP.png]]` for references in the wiki pages <br>
+
+or <br>
+
 `![](https://github.com/RISCOSS/riscoss-platform-core/wiki/images/logo_riscoss_DSP.png)` for references you need the full path (e.g. the readme.md file)
