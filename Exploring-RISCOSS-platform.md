@@ -8,7 +8,7 @@ The public version is feeded with projects hosted in github repository. For subm
 [http://riscossplatform.ow2.org/riscoss/wiki/githubanalyser/](http://riscossplatform.ow2.org/riscoss/wiki/githubanalyser/)
 
 Any user (no registration required) can see the list of current OSS Components
-[[image:riscoss_demo1.png]]
+[[images/UI/PublicDomain_home.png]]
 
 # Exploring a basic risk analysis
 Choosing one of the OSS components, the platform shows the basic risk analysis results. Going down in the page, you can also show the data gathered from the OSS project needed to calculate these risks.
@@ -21,33 +21,33 @@ Basic risk analysis assess about:
 
 For analyzing these risks, the platform is gathering information only from GitHub, for example the** number of contributors**, the **size of the project**, the **number of watchers** or the **number of open issues**.
 
-[[image:riscoss_demo2.png]]
+[[images/UI/PublicDomain_basicresults_Risks.png]]
 
 In this risk analysis results, you can see that there are positive and negative evidence for having the first 2 risks and only positive of having the last 2.
 
-[[image:riscoss_demo3.png]]
+[[images/UI/PublicDomain_login.png]]
 
 # Creating a new OSS component in the public domain
 
 If some user wants to include one project from the github, s/he needs to register in the public domain and log-in (buttons at the bottom of the home page).
 
-[[image:riscoss_demo4.png]]
+[[images/UI/PublicDomain_basicresults_Inputs.png]]
 
 Once, the user logs in, new entities can be created. Registered users also can give us some feedback and provides some expert knowledge assessing risks (options on the top of the home page).
 
-[[image:riscoss_demo5.png]]
+[[images/UI/PublicDomain_newproject.png]]
 
 In order to create a new OSS component in the public domain of the platform, there is only one requirement. The project must be released in the GitHub site. The GITHUB REPOSITORY field should be filled using the git file that you would use if you close the repository, for example: https:~/~/github.com/RISCOSS/riscoss-platform-core.git
 
 You can get this URL from the github.com site (**HTTPS clone URL**).
 
-[[image:riscoss_demo7.png]]
+[[images/UI/PublicDomain_GitHubURL.png]]
 
 After clicking the **CREATE** button, you can add some details about the OSS Component, e.g. a description, you can also can change the **frequency for the data collector** collecting data, the default value is monthly.
 
 It the time to explain that the data collectors are run automatically by the platform according to this configuration. In order to have the data updated in case the user wants to rerun the analysis in the future.
 
-[[image:riscoss_demo8.png]]
+[[images/UI/PublicDomain_datacollector.png]]
 
 Once the new OSS component is created using the **SAVE & VIEW** button at the bottom of the form. The platform runs the data collector in order to get the data from the GitHub. In the field Time Last collected appears the label Running… meanwhile the data collector is collecting data.
 
