@@ -8,10 +8,10 @@ RISCOSS will deliver a decision-making management platform integrated in a busin
 # Tutorials/Guides
 [[Frequently Asked Questions|FAQ]]
 
-## User
+## Users
 [[Exploring RISCOSS platform]]
 
-## Developer
+## Developers
 [[RISCOSS Architecture]]
 
 [[How to contribute]]<br>
