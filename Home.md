@@ -6,15 +6,14 @@ The [RISCOSS project](http://www.riscoss.eu) will offer novel risk identificatio
 RISCOSS will deliver a decision-making management platform integrated in a business-oriented decision-making framework, which together support placing technical OSS adoption decisions into organizational, business strategy and broader OSS community context.
 
 # Tutorials/Guides
-[[Frequently Asked Questions|FAQ]]
+* [[Frequently Asked Questions|FAQ]]
 
 ## Users
-[[Exploring RISCOSS platform]]
+* [[Exploring RISCOSS platform]]
 
 ## Developers
-[[RISCOSS Architecture]]
-
-[[How to contribute]]<br>
-[[How to build RISCOSS platform]]<br>
-[[How to deploy RISCOSS platform]]
+* [[RISCOSS Architecture]]
+* [[How to contribute]]
+* [[How to build RISCOSS platform]]
+* [[How to deploy RISCOSS platform]]
 
