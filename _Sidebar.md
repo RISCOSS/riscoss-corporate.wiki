@@ -3,10 +3,10 @@
 [[Frequently Asked Questions|FAQ]]
 
 **Users**
-* [[Exploring RISCOSS platform]]
+[[Exploring RISCOSS platform]]
 
 **Developers**
-* [[RISCOSS Architecture]]
-* [[How to contribute]]
-* [[How to build RISCOSS platform]]
-* [[How to deploy RISCOSS platform]]
+[[RISCOSS Architecture]]
+[[How to contribute]]
+[[How to build RISCOSS platform]]
+[[How to deploy RISCOSS platform]]
