@@ -1,8 +1,8 @@
 The RISCOSS project provides a public deployment with limited functionalites to explore the kind of results provided by the platform.
 
-The risk analysis results can be explored using the public deployment with no registration. This public deploment provides a limited risk results based on the data that the platform can gather from projects in github repository.
+The risk analysis results can be explored using the public deployment with no registration. This public deployment provides a limited risk results based on the data that the platform can gather from projects in github repository.
 
-The public version is feeded with projects hosted in github repository. For submitting new projects to the public deployment, the RISCOSSS user needs to register.
+The public version is feeded with projects hosted in GitHub repository. For submitting new projects to the public deployment, the RISCOSSS user needs to register.
 
 # Access the RISCOSS public domain
 [http://riscossplatform.ow2.org/riscoss/wiki/githubanalyser/](http://riscossplatform.ow2.org/riscoss/wiki/githubanalyser/)
@@ -11,7 +11,7 @@ Any user (no registration required) can see the list of current OSS Components
 [[images/UI/PublicDomain_home.png]]
 
 # Exploring a basic risk analysis
-Choosing one of the OSS components, the platform shows the basic risk analysis results. Going down in the page, you can also show the data gathered from the OSS project needed to calculate these risks.
+Choosing one of the OSS projects, the platform shows the basic risk analysis results. Going down in the page, you can also show the data gathered from the OSS project needed to calculate these risks.
 
 Basic risk analysis assess about:
 * **Obsolescence**: This type of risk mainly refers to the lack of activeness of the development community, which causes the risk of the software component being out-of-date.
@@ -27,9 +27,11 @@ In this risk analysis results, you can see that there are positive and negative 
 
 [[images/UI/login.png]]
 
-# Creating a new OSS component in the public domain
+# Creating a new OSS project in the public domain
 
-If some user wants to include one project from the github, s/he needs to register in the public domain and log-in (buttons at the bottom of the home page).
+## Step 1: The user needs to register
+
+If some user wants to include one project from the GitHub, s/he needs to register in the public domain and log-in (buttons at the bottom of the home page).
 
 [[images/UI/BasicResults_Inputs.png]]
 
@@ -37,7 +39,9 @@ Once, the user logs in, new entities can be created. Registered users also can g
 
 [[images/UI/PublicDomain_new_project.png]]
 
-In order to create a new OSS component in the public domain of the platform, there is only one requirement. The project must be released in the GitHub site. The GITHUB REPOSITORY field should be filled using the git file that you would use if you close the repository, for example: https://github.com/RISCOSS/riscoss-platform-core.git
+## Step 2: Creating the OSS Project
+
+In order to create a new OSS project in the public domain of the platform, there is only one requirement. The project must be released in the GitHub site. The GITHUB REPOSITORY field should be filled using the git file that you would use if you close the repository, for example: https://github.com/RISCOSS/riscoss-platform-core.git
 
 You can get this URL from the github.com site (**HTTPS clone URL**).
 
@@ -49,17 +53,23 @@ It the time to explain that the data collectors are run automatically by the pla
 
 [[images/UI/PublicDomain_RDC.png]]
 
-Once the new OSS component is created using the **SAVE & VIEW** button at the bottom of the form. The platform runs the data collector in order to get the data from the GitHub. In the field Time Last collected appears the label Running… meanwhile the data collector is collecting data.
+The OSS project is stored in the platform using the **SAVE & VIEW** button at the bottom of the form.
 
-**Note**: This operation can take some minutes.
+## Step 3: Waiting for gathering the OSS project data
+
+Once the new OSS project is created, the platform automatically runs the data collector in order to get the data from the GitHub. In the field Time Last collected appears the label **Running…** meanwhile the data collector is collecting data.
 
 [[images/UI/RDC_running.png]]
+
+**Note**: This operation can take some minutes.
 
 When the data collection is finished, the Time Last Collected is filled with the current date/time.
 
 [[images/UI/RDC_done.png]]
 
-The user can run the risk analysis using the RUN SIMPLE ANALYSIS button at the Basic Risk Analysis section
+## Step 4: Running a basic risk analysis
+
+The user can run the risk analysis using the RUN SIMPLE ANALYSIS button at the Basic Risk Analysis section.
 
 [[images/UI/Run_basic_analysis.png]]
 
