@@ -71,4 +71,4 @@ Once the entity is saved, the Data Collector Manager will start to schedule the 
 # Layers and Entitis on the domain
 Layers and Entities can also be browsed by choosing the corresponding menu items in the **Layer manager** menu (i.e. Layer and Entity index).
 
-[[images/UI/EntiyIndex.png]]
+[[images/UI/EntityIndex.png]]
