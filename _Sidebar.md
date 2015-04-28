@@ -1,4 +1,4 @@
-[[RISCOSS Platform|Home]]<br>
+[[RISCOSS|Home]]<br>
 
 [[Frequently Asked Questions|FAQ]]<br>
 
