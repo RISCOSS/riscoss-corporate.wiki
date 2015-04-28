@@ -12,7 +12,7 @@
 [[How to manage risk sessions]]<br>
  
 ###Developers
-[[RISCOSS Architecture]]<br><br>
+[[RISCOSS Architecture]]<br>
 
 [[How to contribute]]<br>
 [[How to build RISCOSS platform]]<br>
