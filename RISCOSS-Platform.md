@@ -1,4 +1,5 @@
-RISCOSS Platform supports the decisions related to risk management. Risk managers can analyse the associated risks than raise when a specific OSS Project is going to be adopted by an organization. 
+RISCOSS Platform supports the decisions related to risk management. Risk managers can analyse the associated risks than raise when a specific OSS Project is going to be adopted by an organization.
+ 
 RISCOSS needs different user profiles working together.
 
 [[images/riscoss_users.png]]
