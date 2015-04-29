@@ -10,7 +10,7 @@ Evidences are represented graphically as in this figure:
 The graphical picture summarizes some conclusions that can be inferred from the two Evidence values:
 - The red area in the right part indicates the evidence of risk
 - The green area in the left part indicates the absence of risk
-- The white arrow indicates the compound signal given by green - red (i.e., it says if overall there is a tendency towards a positive or negative evidence of risk)
+- The white arrow indicates the risk exposure, calculated as green - red (i.e., it says if overall there is a tendency towards a positive or negative evidence of risk)
 
 ## Distribution
 
