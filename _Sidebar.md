@@ -20,4 +20,4 @@
 
 ###Others
 [Risk Data Collectors](https://github.com/RISCOSS/riscoss-data-collector/wiki)<br>
-[Risk Models][https://github.com/RISCOSS/riscoss-risk-modeling/wiki)<br>
+[Risk Models](https://github.com/RISCOSS/riscoss-risk-modeling/wiki)<br>
