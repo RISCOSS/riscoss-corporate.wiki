@@ -22,3 +22,6 @@ RISCOSS will deliver a decision-making management platform integrated in a busin
 * [[How to build RISCOSS platform]]
 * [[How to deploy RISCOSS platform]]
 
+## Specific information
+* Risk Models in [riscoss-risk-modeling repository Wiki](https://github.com/RISCOSS/riscoss-risk-modeling/wiki)
+* Risk Data Collectors if [riscoss-data-collector repository Wiki](https://github.com/RISCOSS/riscoss-data-collector/wiki)
