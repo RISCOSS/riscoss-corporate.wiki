@@ -12,5 +12,4 @@ In the RISCOSS community, the EU and partners of the consortium take a leading r
 
 RISCOSS community ecosystems is composed by multidisciplinar groups with several actitivites associated to the different groups.
 
-[[images/RISCOSS_Community.png]
-
+[[images/riscoss_community.png]
