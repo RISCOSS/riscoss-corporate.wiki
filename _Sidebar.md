@@ -1,4 +1,6 @@
-[[RISCOSS|Home]]<br>
+[[RISCOSS Wiki|Home]]<br>
+[[RISCOSS Governance]]<br>
+[[Get Involved]]<br>
 
 [[Frequently Asked Questions|FAQ]]<br>
 
