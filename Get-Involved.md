@@ -9,7 +9,7 @@ There are several ways to contribute to RISCOSS project
 
 ##Give us your feedback
 
-Use the feedback option in the public deployment or send us a an email to riscoss-riscoss-feedback@essi.upc.edu
+Use the feedback option in the public deployment or send us a an email to riscoss-feedback@essi.upc.edu
 
 ##Testing
 
