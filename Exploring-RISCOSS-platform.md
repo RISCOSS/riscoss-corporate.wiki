@@ -75,6 +75,6 @@ The user can run the risk analysis using the RUN SIMPLE ANALYSIS button at the B
 
 Getting the results for this component using the data from GitHub.
 
-[[images/UI/BasicResuts_riscoss-modeling.png]]
+[[images/UI/BasicResuts_riscoss-platform-core.png]]
 
 This entity is now part of the public domain, so any non-register user can see the results for this OSS project.
