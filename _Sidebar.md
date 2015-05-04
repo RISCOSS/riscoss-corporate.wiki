@@ -1,4 +1,5 @@
-[[RISCOSS|Home]]<br>
+[[RISCOSS Governance]]<br>
+[[Get Involved]]<br>
 
 [[Frequently Asked Questions|FAQ]]<br>
 
@@ -17,3 +18,7 @@
 [[How to contribute]]<br>
 [[How to build RISCOSS platform]]<br>
 [[How to deploy RISCOSS platform]]<br>
+
+###Others
+[Risk Data Collectors](https://github.com/RISCOSS/riscoss-data-collector/wiki)<br>
+[Risk Models](https://github.com/RISCOSS/riscoss-risk-modeling/wiki)<br>

@@ -1,4 +1,4 @@
-Producers (see [[RISCOSS Platform]]]) need create the Entities to be analysed. These Entities can be organised in Layers. A Layer defines a logical group of entities, their structure, and a parent-child relationship with another layer. This parent-child relationship is implicitly defined for all the entities belonging to a layer and allows the user to create a hierarchy of entities. In addition to the hierarchy of entities, layers also defines the attributes associated to the entities belonging to it.
+Producers (see [[RISCOSS Platform]]) need create the Entities to be analysed. These Entities can be organised in Layers. A Layer defines a logical group of entities, their structure, and a parent-child relationship with another layer. This parent-child relationship is implicitly defined for all the entities belonging to a layer and allows the user to create a hierarchy of entities. In addition to the hierarchy of entities, layers also defines the attributes associated to the entities belonging to it.
 
 [[images/entities_tree.png]]
 
@@ -8,7 +8,7 @@ The assets management is centralised in the **Layer manager** menu.
 
 [[images/UI/LayerManager_menu.png]]
 
-# Step 1: Creating the Layers
+# Step 1: Creating Layers
 RISCOSS can run risk assessment at different levels. Therefore, the first step is specifying your own organization structure, defining the different organisational units (layers) of analysis to be put under RISCOSS’ supervision. 
 RISCOSS uses as essential organizational unit the OSS Component, in the sense of the Product produced by an OSS Project to be adopted in any of the company's organizational units.
 
@@ -68,7 +68,7 @@ The data collector is selected using the tick of the data collector, and dependi
 For example, the user is associating a Jira data collector that is able to retrieve bug tracking data from a JIRA system, and he has to provide the URI where this system is installed and the credentials for accessing to it.
 Once the entity is saved, the Data Collector Manager will start to schedule the data collectors associated to the different entities, and run them for populating the Risk Data Repository with risk data that can be then used when the actual risk analysis will be performed.
 
-# Layers and Entitis on the domain
+#Step 4: Layers and Entities on the domain
 Layers and Entities can also be browsed by choosing the corresponding menu items in the **Layer manager** menu (i.e. Layer and Entity index).
 
 [[images/UI/EntityIndex.png]]
