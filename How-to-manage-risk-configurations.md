@@ -22,9 +22,9 @@ Risk and goal models can also be browsed by choosing the corresponding menu item
 [[images/UI/RiskModelIndex.png]]
  
 #Step 2: Creating Risk Configurations
-Once the models to be used for the risk analysis are uploaded to the platform, several Risk Configurations can be created. Each Risk Configuration is facing the group of risks and risk categories to be analysed when the user analyses a concrete Entity (see Risk Sessions Management).~
+Once the models to be used for the risk analysis are uploaded to the platform, several Risk Configurations can be created. Each Risk Configuration is facing the group of risks and risk categories to be analysed when the user analyses a concrete Entity (see Risk Sessions Management).
 
-The assets management is centralised in the** Risk configuration manager** menu.
+The assets management is centralised in the **Risk configuration manager** menu.
 
 [[images/UI/RiskConfigurationManager_menu.png]]
 
