@@ -13,6 +13,6 @@ Once the platform is deployed and the *SysAdmin* creates the user accounts (**[[
 
 [[images/riscoss_configuration.png]]
 
-* **[[Step 1|How to manage assets]]**: Configuring the Assets that are going to be analysed. Assets are the entities the risk manager wants to analyse. (*Producer*)
-* **[[Step 2|How to manage risk configurations]]**: Configuring the Risk Configuration used in the Asset Analysis. (*Modeller*)
-* **[[Step 3|How to manage risk sessions]]**: Creating Risk Sessions that allows the user managing the different analysis performed for different Assets using different Risk Configurations. (*Consumer*)
+* **[[Step 1|How to manage assets]]**: Configuring the Assets that are going to be analysed. Assets are the entities the risk manager wants to analyse. (**Producer**)
+* **[[Step 2|How to manage risk configurations]]**: Configuring the Risk Configuration used in the Asset Analysis. (**Modeller**)
+* **[[Step 3|How to manage risk sessions]]**: Creating Risk Sessions that allows the user managing the different analysis performed for different Assets using different Risk Configurations. (**Consumer**)
