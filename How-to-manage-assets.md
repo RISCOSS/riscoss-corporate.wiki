@@ -8,7 +8,7 @@ The assets management is centralised in the **Layer manager** menu.
 
 [[images/UI/LayerManager_menu.png]]
 
-# Step 1: Creating the Layers
+# Step 1: Creating Layers
 RISCOSS can run risk assessment at different levels. Therefore, the first step is specifying your own organization structure, defining the different organisational units (layers) of analysis to be put under RISCOSS’ supervision. 
 RISCOSS uses as essential organizational unit the OSS Component, in the sense of the Product produced by an OSS Project to be adopted in any of the company's organizational units.
 
