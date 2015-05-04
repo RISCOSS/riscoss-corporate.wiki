@@ -68,7 +68,7 @@ The data collector is selected using the tick of the data collector, and dependi
 For example, the user is associating a Jira data collector that is able to retrieve bug tracking data from a JIRA system, and he has to provide the URI where this system is installed and the credentials for accessing to it.
 Once the entity is saved, the Data Collector Manager will start to schedule the data collectors associated to the different entities, and run them for populating the Risk Data Repository with risk data that can be then used when the actual risk analysis will be performed.
 
-#Step 4: Layers and Entities on the domain
+#Step 4: Exploring Layers and Entities
 Layers and Entities can also be browsed by choosing the corresponding menu items in the **Layer manager** menu (i.e. Layer and Entity index).
 
 [[images/UI/EntityIndex.png]]
