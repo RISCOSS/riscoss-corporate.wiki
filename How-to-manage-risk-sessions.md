@@ -12,7 +12,8 @@ Choosing **New risk analysis session** option from **Risk Analysis** menu appear
 After clicking the **PERFORM EVALUATION** button, the risk analysis results are shown.
 [[images/UI/BasicResults_Risks.png]]
  
-#Step 2: Risk Analysis sessions on the domain
+#Step 2: Exploring Ris Analysis sessions on the domain
+
 Risk analysis sessions can be browsed by choosing the **Risk analysis sessions** option from the **Risk Analysis** menu.
 [[images/UI/RiskAnalysisIndex.png]]
  
