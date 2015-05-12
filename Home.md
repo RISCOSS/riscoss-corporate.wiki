@@ -13,6 +13,7 @@ RISCOSS will deliver a decision-making management platform integrated in a busin
 ## Users
 * [[Exploring RISCOSS platform]]
 * [[RISCOSS Platform]]<br>
+* [[How to read analysis results]]<br>
 * [[How to manage domains]]<br>
 * [[How to manage assets]]<br>
 * [[How to manage risk configurations]]<br>
