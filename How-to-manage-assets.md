@@ -18,7 +18,7 @@ Choosing **New layer** option from **Layer manager** menu and enter the layer’
 
 After clicking the **CREATE** button, you can add some details about the layer:
 * The parent-child relation to other existing layers (**child** field).
-* The survey URL to collect contextual data (**Data collection survey URL** field). Details in LimeSurvey Data Collector.
+* The survey URL to collect contextual data (**Data collection survey URL** field). Details in [[How to use LimeSurvey Questionnaires]].
 * The attributes that describes the entities belonging to this layer. Dragging field from the palette on the right (**Property definitions for entities in layer…** section).
 
 [[images/UI/LayerEdit_form.png]]
