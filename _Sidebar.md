@@ -5,9 +5,9 @@
 
 ###Users
 [[Exploring RISCOSS platform]]<br>
-[[How to read analysis results]]<br>
 
 [[RISCOSS Platform]]<br>
+[[How to read analysis results]]<br>
 [[How to manage domains]]<br>
 [[How to manage assets]]<br>
 [[How to manage risk configurations]]<br>
