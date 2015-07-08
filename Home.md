@@ -11,8 +11,8 @@ RISCOSS will deliver a decision-making management platform integrated in a busin
 * [[Frequently Asked Questions|FAQ]]
 
 ## Users
-* [[Exploring RISCOSS platform]]
 * [[RISCOSS Platform]]<br>
+* [[Exploring RISCOSS platform]]
 * [[How to read analysis results]]<br>
 * [[How to manage domains]]<br>
 * [[How to manage assets]]<br>
