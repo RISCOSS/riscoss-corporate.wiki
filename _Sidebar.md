@@ -3,10 +3,11 @@
 
 [[Frequently Asked Questions|FAQ]]<br>
 
-###Users
+###Get Started
+[[RISCOSS Platform]]<br>
 [[Exploring RISCOSS platform]]<br>
 
-[[RISCOSS Platform]]<br>
+###Users
 [[How to read analysis results]]<br>
 [[How to manage domains]]<br>
 [[How to manage assets]]<br>
