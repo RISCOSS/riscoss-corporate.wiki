@@ -1,42 +1,38 @@
-# Deploying the RISCOSS Platform (single domain)
+# Deploying the RISCOSS Corporate
 
-After having built the RISCOSS Platform you will need the following artifacts in order to deploy it:
+## Prerequisites
 
-* The RISCOSS Platform Domain Manager WEB application, located in `riscoss-platform/riscoss-platform-dm/riscoss-platform-dm-war/target`
-* The RISCOSS Platform Domain Manager XAR application, located in `riscoss-platform/riscoss-platform-dm/riscoss-platform-dm-distribution/riscoss-platform-dm-ui-wiki-all/target`
-* The RISCOSS Platform Risk Data Repository WEB application, located in `riscoss-platform/riscoss-platform-rdr/riscoss-platform-rdr-war/target`
-* A servlet container
-* A database driver
-
-In this document we will deploy the RISCOSS Platform using [Tomcat 7.0](http://tomcat.apache.org) and the [HSQLDB](http://hsqldb.org) database.
-
-## Installing Tomcat
+RISCOSS Corporate is a web application. Therefore, you need to install a web server, e.g. Tomcat.
 
 Please refer to http://tomcat.apache.org for installation instruction.
 
-## Unpacking RISCOSS Platform WEB applications
+## Unpacking RISCOSS Corporate WEB Application
 
-* Create a directory `riscoss` in the `webapps` directory of your Tomcat installation.
-* Unpack the RISCOSS Platform Domain Manager WEB application in this directory using the command `jar xvf riscoss-platform-dm-war-VERSION.war`
-* Create a directory `rdr` in the `webapps` directory of your Tomcat installation.
-* Unpack RISCOSS Platform Risk Data Repository WEB application in this directory using the command `jar xvf riscoss-platform-rdr-war-VERSION.war`
+* Copy the war into the webapps directory of Tomcat
+* Open the browser and connect to http://127.0.0.1:8080/<RiscossWebAppName>/
 
-## Installing the database driver
+## Further Configuration
 
-* Download the HSQLDB database driver from `http://search.maven.org/remotecontent?filepath=hsqldb/hsqldb/1.8.0.10/hsqldb-1.8.0.10.jar`
-* Copy it under `webapps/riscoss/WEB-INF/lib` of your Tomcat installation
+Once generated, the .war file can be deployed as is. However, there are some further settings that you may want to edit.
 
-## Starting the server and installing the RISCOSS Platform Domain Manager XAR application
+To run Bayesian networks:
+* Download jsmile.dll from the JSmile website (Registration needed); you can choose the package that works for you (Linux, Windows or MacOS X)
+* Manually copy the file "smile.jar" from <RiscossWebAppName>/WEB-INF/classes to <RiscossWebAppName>/WEB-INF/lib (need to understand how to do this at compilation time)
+* Copy the native library (e.g., on Mac it is "libjsmile.jnilib", on Linux "libjsmile.so") in tomcat/shared/lib. If the directory does not exists, create it
+* Modify the following lines with your path, and the add them to tomcat/bin/setenv.sh (if the file does not exists, create it);
+ LD_LIBRARY_PATH=path/to/tomcat/shared/lib:$LD_LIBRARY_PATH JAVA_OPTS="-Djava.library.path=path/to/tomcat/shared/lib"
+* Put the smile.jar that comes either with the Riscoss WAR or/and with the jsmile.dll, to the folder
+<Tomcat>/webapps/<RiscossWebAppName>/WEB-INF/lib
+* Restart Tomcat
 
-* Open the file `webapps/riscoss/WEB-INF/xwiki.cfg` and uncomment the line `xwiki.superadminpassword=system`
-* Start the Tomcat server using the script `bin/startup.sh` in your Tomcat installation.
-* Open a browser and go to the following URL: `http://localhost:8080/riscoss/bin/login/XWiki/XWikiLogin`
-* Login as `superadmin` with password `system`
-* In the top `Wiki: xwiki` menu choose `Administration`
-* Click on the button `Choose a file` and select on your filesystem the file `riscoss-platform-dm-ui-wiki-all.xar` located in `riscoss-platform/riscoss-platform-dm/riscoss-platform-dm-distribution/riscoss-platform-dm-ui-wiki-all/target` of the source code repository
-* Click on the link `riscoss-platform-dm-ui-wiki-all.xar` in the availabe packages section. A list of documents should appear on the right half of the page.
-* Go down this list and click on the `Import` button
-* Once finished click on the `Log-out` button on the top right
-* You can now re-login using the `Admin` user name, and `admin` as a password.
+## Database Location
 
-The RISCOSS Platform Domain Manager is built on top of the XWiki Platform. For more information you can also look at http://platform.xwiki.org/xwiki/bin/view/Main/Documentation
+By default the database is created in a folder inside <RiscossWebApp>. But, its location can be configured, editing the file RiscossWebApp\WEB-INF\web.xml with the following content:
+ 	<context-param>
+ 		<param-name>eu.riscoss.db.address</param-name>
+ 		<param-value>plocal:/path/to/riscoss/db</param-value>
+ 	</context-param>
+ 	<context-param>
+ 		<param-name>eu.riscoss.db.name</param-name>
+ 		<param-value>riscoss-db-name</param-value>
+ 	</context-param>
