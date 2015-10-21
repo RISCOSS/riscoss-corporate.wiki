@@ -21,6 +21,6 @@
 [[How to deploy RISCOSS platform]]<br>
 
 ###Others
-[RISCOSS GithubAnalizer](https://github.com/RISCOSS/riscoss-githubanalizer/wiki)<br>
+[RISCOSS GithubAnalizer](https://github.com/RISCOSS/riscoss-githubanalyzer/wiki)<br>
 [Risk Data Collectors](https://github.com/RISCOSS/riscoss-data-collector/wiki)<br>
 [Risk Models](https://github.com/RISCOSS/riscoss-risk-modeling/wiki)<br>
