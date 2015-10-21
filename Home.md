@@ -7,7 +7,6 @@ RISCOSS will deliver a decision-making management platform integrated in a busin
 
 # Get Started
 * [[RISCOSS Platform]]<br>
-* [[Exploring RISCOSS platform]]
 
 # Tutorials/Guides
 * [[RISCOSS Governance]]
