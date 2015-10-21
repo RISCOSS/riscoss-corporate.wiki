@@ -20,7 +20,6 @@ RISCOSS will deliver a decision-making management platform integrated in a busin
 * [[How to manage assets]]<br>
 * [[How to manage risk configurations]]<br>
 * [[How to manage risk sessions]]<br>
-* [[How to use LimeSurvey questionnaires]]<br>
 
 ## Developers
 * [[RISCOSS Architecture]]
