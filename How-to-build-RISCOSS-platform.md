@@ -1,6 +1,6 @@
 # How to set up the RISCOSS Corporate workspace
 
-## Configure Work Environment – RISCOSS
+For configuring the work environment (RISCOSS) you need to follow the next steps:
 
 1) Clone the following repositories in a same root directory: 
 
