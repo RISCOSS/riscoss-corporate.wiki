@@ -1,17 +1,45 @@
-# Building
+# How to set up the RISCOSS Corporate workspace
 
-## Prerequisites
+## Configure Work Environment – RISCOSS
 
-In order to build the RISCOSS Platform you need to:
+1) Clone the following repositories in a same root directory: 
 
-* Install [Java JDK7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
-* Install [Maven 3.0.5](http://maven.apache.org)
-* Set the environment variable `MAVEN_OPTS` to the value `-Xmx1024m -XX:MaxPermSize=256m`
-* Put the file `settings.xml` in your local Maven directory (usually located under `.m2` in your home directory). The `settings.xml` file is available in the `etc` directory of this repository.
-* Donwload and copy the [Smile](https://dslpitt.org/genie) binary library to `riscoss-platform-jsmile/src/main/resources/`. The library to copy depends on your operating system. For Linux/X86_64 it's called `libjsmile.so`
-	
-## How to build
+* https://github.com/RISCOSS/riscoss-data-collector
+* https://github.com/RISCOSS/riscoss-analyser
+* https://github.com/RISCOSS/riscoss-corporate 
 
-To build the RISCOSS Platform just run the command `mvn install` from the root directory.
+2) In Eclipse, select File > Import > Existing Maven Project, and select the root directory where the repositories were cloned 
 
-Depending on your connection speed, and the number of artifacts to download, it will take between 5 and 20 minutes to build the whole platform.
+3) Install and proceed with all the required software Eclipse will ask to install while importing. 
+
+4) Install GWT plugin in Eclipse in Help > Install New Software, introduce the following link: https://dl.google.com/eclipse/plugin/4.4 and select: 
+
+* Google App Engine Tools for Maven (requires m2e-wtp 1.5+) 
+* Google Plugin for Eclipse (required) 
+* GWT Designer for GPE 
+* SDKs 
+
+5) Eclipse will detect some “Validation message” errors. These errors can be ignored: just right click on riscoss-webapp project, go to Properties > Validation, check “Enable project specific settings” and uncheck “Web (2.2 – 2.4) Validator”. Now no errors should appear. 
+
+6) Now right click on riscoss-webapp project, go to Properties > Java Build Path > Source Tab, and configure the source folders to be like the images at the end of the document.
+
+7) Then, in Libraries Tab, select Add Library and select the Google Web Toolkit to add. 
+
+8) Right click on riscoss-webapp and go to Properties > Google > Web Toolkit and enable “Use Google Web Toolkit”.
+
+9) Now go to Run > Run Configurations > Web Application 
+
+In Main tab, change Main class to “com.google.gwt.dev.DevMode”
+
+In GWT tab, check “Super Development Mode” 
+
+In Arguments tab, you will need to specify Program Arguments: 
+
+-superDevMode -startupUrl index.jsp -logLevel INFO -port 8888 -remoteUI "${gwt_remote_ui_server_port}:${unique_id}" -codeServerPort 9997 -war /path/to/RISCOSS/riscoss-corporate/riscoss-webapp/src/main/webapp eu.riscoss.RiscossWebApp eu.riscoss.analysis eu.riscoss.layers eu.riscoss.whatifanalysis eu.riscoss.entities eu.riscoss.models eu.riscoss.riskconfs eu.riscoss.report eu.riscoss.rdr eu.riscoss.riskanalysis eu.riscoss.ras eu.riscoss.admin eu.riscoss.auth
+
+and VM Arguments:
+
+-Xss2048k -Xmx2048m -XX:MaxPermSize=512m
+
+10) Now, to check if everything is set up properly, right click on riscoss-webapp project,and go to Run As > Google Web Application (GWT Super Dev Mode). Select index.jsp and click on Run.
+
