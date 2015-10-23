@@ -22,7 +22,7 @@ If you consider that something is missing, you can also add new pages following 
 
 #Contribute Code
 In order to separate the contributions from the different developers groups (see RISCOSS Ecosystem above), there are several repositories in the GitHub where RISCOSS developers can contribute.
-* Developers interested in the platform core (except the Risk Analysis Engine) and the user interface, can contribute to [`RISCOSS/riscoss-platform-core`](https://github.com/RISCOSS/riscoss-platform-core) and [`RISCOSS/riscoss-wiki-ui`](https://github.com/RISCOSS/riscoss-wiki-ui)
+* Developers interested in the riscoss corporate version (except the Risk Analysis Engine) and the user interface, can contribute to [`RISCOSS/riscoss-corporate`](https://github.com/RISCOSS/riscoss-corporate).
 * Developers interested on analysis techniques (Risk Analysis Engine) can contribute to [`RISCOSS/riscoss-risk-analyser`](https://github.com/RISCOSS/riscoss-risk-analyser)
 * Risk Data Collector developers can contribute adding new data collectors to [`RISCOSS/riscoss-data-collector`](https://github.com/RISCOSS/riscoss-data-collector)
 
