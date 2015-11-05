@@ -44,7 +44,7 @@ In order to separate the contributions from the different developers groups (see
 * Developers interested on analysis techniques (Risk Analysis Engine) can contribute to [`RISCOSS/riscoss-risk-analyser`](https://github.com/RISCOSS/riscoss-risk-analyser)
 * Risk Data Collector developers can contribute adding new data collectors to [`RISCOSS/riscoss-data-collector`](https://github.com/RISCOSS/riscoss-data-collector)
 
-All the repositories contains a `How to contribute` tutorial with specific instructions.
+All the repositories contain a `How to contribute` tutorial with specific instructions.
 
 #Contribute Models
 Risk and goal modelers can contribute to the RISCOSS knowlegde base adding new risk and goal models to [`RISCOSS/riscoss-risk-modeling`](https://github.com/RISCOSS/riscoss-risk-modeling)
