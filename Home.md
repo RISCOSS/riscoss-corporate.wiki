@@ -8,7 +8,7 @@ RISCOSS corporate platform deliver a decision-making management platform integra
 # Get Started
 * [[RISCOSS Platform]]<br>
 
-# Tutorials/Guides
+# RISCOSS Community
 * [[RISCOSS Governance]]
 * [[Get Involved]]
 * [[Frequently Asked Questions|FAQ]]
