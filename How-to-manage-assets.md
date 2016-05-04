@@ -59,7 +59,7 @@ At the bottom of the form, the data collectors can be configured (see Step 3).
 
 ## Step 2.3: Inporting Entities
 
-Note: The imported file can be customised using an xml file. Details about the configuration of the imported file in [[How to configure entities import file]]
+**Note**: The imported file can be customised using an xml file. Details about the configuration of the imported file in [[How to configure entities import file]]
 
 # Step 3: Configuring Data Collectors for Entities
 
