@@ -59,6 +59,8 @@ At the bottom of the form, the data collectors can be configured (see Step 3).
 
 ## Step 2.3: Inporting Entities
 
+Note: The imported file can be customised using an xml file. Details about the configuration of the imported file in [[How to configure entities import file]]
+
 # Step 3: Configuring Data Collectors for Entities
 
 In the Entity form (when the entity is created or edited), at the bottom there is the list of available data collectors. The available data collectors are those that have been configured in the system by a system administrator, and the parameters the user has to fill depend on the nature of the data collector.
