@@ -19,6 +19,7 @@ RISCOSS corporate platform deliver a decision-making management platform integra
 * [[How to manage assets]]<br>
 * [[How to manage risk configurations]]<br>
 * [[How to manage risk sessions]]<br>
+* [[How to configure entities import file]]<br>
 
 ## Developers
 * [[RISCOSS Architecture]]
