@@ -28,7 +28,7 @@ The layer is stored in the platform using **SAVE & VIEW** button at the bottom o
 [[images/UI/Layer_form.png]]
 
 #Step 2: Creating Entities
-There is 3 options to start creating entities. The first 2 options are meant to create entities manually and the last one to import a file. 
+There are 3 options to create entities. The first 2 options are meant to create entities manually and the last one to import them from a file. 
 
 ## Step 2.1: Start creating an Entity from the menu
 
