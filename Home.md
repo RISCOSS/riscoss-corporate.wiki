@@ -23,6 +23,7 @@ RISCOSS corporate platform deliver a decision-making management platform integra
 ## Developers
 * [[RISCOSS Architecture]]
 * [[How to contribute]]
+* [[How to setup RISCOSS workspace
 * [[How to build RISCOSS platform]]
 * [[How to deploy RISCOSS platform]]
 
