@@ -17,7 +17,7 @@
 [[RISCOSS Architecture]]<br>
 
 [[How to contribute]]<br>
-[[How to set up RISCOSS workspace]]<br>
+[[How to setup RISCOSS workspace]]<br>
 [[How to deploy RISCOSS platform]]<br>
 
 ###Others
