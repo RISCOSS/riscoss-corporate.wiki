@@ -18,6 +18,7 @@
 
 [[How to contribute]]<br>
 [[How to setup RISCOSS workspace]]<br>
+[[How to build RISCOSS platform]]<br>
 [[How to deploy RISCOSS platform]]<br>
 
 ###Others
