@@ -12,6 +12,8 @@
 [[How to manage assets]]<br>
 [[How to manage risk configurations]]<br>
 [[How to manage risk sessions]]<br>
+<br>
+[[How to configure entities import file]]<br>
 
 ###Developers
 [[RISCOSS Architecture]]<br>
