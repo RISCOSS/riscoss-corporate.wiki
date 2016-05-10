@@ -1,0 +1,1 @@
+# How to configure the entities import XML file
