@@ -23,7 +23,7 @@ We need to define:
 * The ```<sheet_name>``` where the entities are defined
 * The hierarchy of layers, using nested ```<layer>``` tags for each layer and adding a _entity\_column_ for each one attribute to define at which hierarchy level references each entity
 
-An example of this configuration:
+An example of this configuration with a two level hierarchy:
 
 ```xml
 <relationships>
