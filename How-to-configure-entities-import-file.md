@@ -1,1 +1,139 @@
 # How to configure the entities import XML file
+
+## How to upload/download the configuration file
+
+An XML file is required in order to configure the entities information imported in a XLSX file. This file can be uploaded to the system by administrators from the **Import configuration** page in the **Admin** section. 
+
+[[images/UI_webapp/ImportConfiguration.png]]
+
+The current configuration file can be downloaded by clicking the anchor. It is also possible to replace the current file by uploading a new one.
+
+[[images/UI_webapp/ImportConfiguration_page.png]]
+
+## How to configure the XML file
+
+There are two main sections which need to be configure in the import configuration file: **Relationships** and **Entities**.
+
+### Relationships
+
+The **relationships** block defines the layer hierarchy of the entities to be imported and how they are displayed in the XLSX file.
+
+We need to define:
+
+* The ```<sheet_name>``` where the entities are defined
+* The hierarchy of layers, using nested ```<layer>``` tags for each layer and adding a _entity\_column_ for each one attribute to define at which hierarchy level references each entity
+
+An example of this configuration:
+
+```xml
+<relationships>
+    <sheet_name>IPR Registry</sheet_name>
+    <layer entity_column="2">
+        <layer entity_column="6"/>
+    </layer>
+</relationships>
+```
+
+Notice that this configuration allows any number of hierarchy levels.
+
+### Entities
+
+The **entities** block defines, for every entity in every row, which information needs to be imported and how it is displayed in the xlsx file.
+
+Every information is defined as a ```<custom_field>``` which has three elements:
+
+* The id of the information. This can be configured in two different ways:
+	* Providing a ```<id_column>``` tag, which defines the column where the id is defined
+    * Providing a ```<id>``` tag, which defines the id itself
+* The value of the information. This can be configured in two different ways:
+	* Providing a ```<value>``` tag, which defines the value itself
+	* Providing a ```<value_column>``` tag, which defines the column where the value is defined
+* The ```<prefix>``` of the id, especially useful when using a ```<id_column>``` tag
+
+An example of a custom field:
+
+```xml
+<custom_field>
+    <id_column>4</id_column>
+    <value>1</value>
+    <prefix>#target:</prefix>
+</custom_field>
+```
+
+Several custom fields can be defined per entity. To configure all the information of an ```<imported_entity>``` element, it is necessary to provide:
+* The ```<sheet_name>``` where the information is defined
+* The ```<name_column>```, that is the column where the entity name is defined
+* The ```<custom_information>```, which consists in a nested array of ```<custom_field>``` tags
+
+An example of an imported entity:
+
+```xml
+<imported_entity>
+    <sheet_name>IPR Registry</sheet_name>
+    <name_column>2</name_column>
+    <custom_information>
+        <custom_field>
+            <id_column>4</id_column>
+            <value>1</value>
+            <prefix>#parent:</prefix>
+        </custom_field>
+        <custom_field>
+            <id>Technology</id>
+            <value_column>3</value_column>
+            <prefix/>
+        </custom_field>
+    </custom_information>
+</imported_entity>
+```
+
+Finally all imported entities are nested in a ```<entities>``` tag, and both ```<relationships>``` and ```<entities>``` are nested in the root ```<config>``` tag.
+
+Here is an example of a possible complete configuration file
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<config>
+	<relationships>
+		<sheet_name>IPR Registry</sheet_name>
+		<layer entity_column="2">
+			<layer entity_column="6"/>
+		</layer>
+	</relationships>
+	<entities>
+		<imported_entity>
+			<sheet_name>IPR Registry</sheet_name>
+			<name_column>2</name_column>
+			<custom_information>
+				<custom_field>
+					<id_column>4</id_column>
+					<value>1</value>
+					<prefix>#parent:</prefix>
+				</custom_field>
+				<custom_field>
+					<id>Technology</id>
+					<value_column>3</value_column>
+					<prefix/>
+				</custom_field>
+			</custom_information>
+		</imported_entity>
+		<imported_entity>
+			<sheet_name>IPR Registry</sheet_name>
+			<name_column>6</name_column>
+			<custom_information>
+				<custom_field>
+					<id_column>8</id_column>
+					<value>1</value>
+					<prefix>#</prefix>
+				</custom_field>
+				<custom_field>
+					<id>linking</id>
+					<value_column>9</value_column>
+					<prefix/>
+				</custom_field>
+			</custom_information>
+		</imported_entity>
+	</entities>
+</config>
+```
+
+Notice that it is important to have a properly configuration file that fits with the information displayed in the XLSX file. If the configuration is not properly setted, the entities importation may not work.
