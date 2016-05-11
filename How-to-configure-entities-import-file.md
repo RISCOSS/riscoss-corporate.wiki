@@ -1,8 +1,9 @@
 # How to configure the entities import XML file
 
-## How to upload/download the configuration file
+RISCOSS allow importing entities from an Excel file (XLST), the content of the file cointaining the information to be included can be customised. This customisation is done using an XML file. This file should be uploaded to the sytem and will be used when the user import entities from a file.
 
-An XML file is required in order to configure the entities information imported in a XLSX file. This file can be uploaded to the system by administrators from the **Import configuration** page in the **Admin** section. 
+## How to upload/download the configuration file
+The configuration file must be uploaded to the system by administrators from the **Import configuration** page in the **Admin** section. 
 
 [[images/UI_webapp/ImportConfiguration.png]]
 
@@ -16,7 +17,7 @@ There are two main sections which need to be configure in the import configurati
 
 ### Relationships
 
-The **relationships** block defines the layer hierarchy of the entities to be imported and how they are displayed in the XLSX file.
+The **relationships** block defines the layer hierarchy of the layers to be imported and how they are displayed in the XLSX file (defining the column where the information is placed). The layers hierarchy must correspond to the hierarchy defined in RISCOSS.
 
 We need to define:
 
@@ -33,6 +34,8 @@ An example of this configuration with a two level hierarchy:
     </layer>
 </relationships>
 ```
+
+The columns defined in this section correspond to the name of the **Entity** to be imported. For example, in this case, in column 2 there are the names of the entities corresponding to the root layer and in column 6 the names of the entities corresponding to the leaf layer.
 
 Notice that this configuration allows any number of hierarchy levels.
 
