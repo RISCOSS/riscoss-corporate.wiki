@@ -50,7 +50,7 @@ After clicking the **New entity** button, you can add/edit some details about th
 * The entity's custom information (**Custom information** tab panel)
 * Configuration of entity's data collectors (**Data collectors** tab panel)
 * The entity's collected data (**Data repository** tab panel)
-* A list of existing Risk Analysis Session in the domain associated to the entity (**Analysis Sessions*)
+* A list of existing Risk Analysis Session in the domain associated to the entity (**Analysis Sessions** tab panel)
 
 [[images/UI_webapp/entity_info.png]]
 
