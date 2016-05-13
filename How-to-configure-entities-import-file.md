@@ -139,4 +139,16 @@ Here is an example of a possible complete configuration file
 </config>
 ```
 
-Notice that it is important to have a properly configuration file that fits with the information displayed in the XLSX file. If the configuration is not properly setted, the entities importation may not work.
+## Importation XLSX file
+
+It is important to have a properly configuration file that fits with the information displayed in the XLSX file. If the configuration is not properly setted, the entities importation may not work.
+
+For the example configuration file above, it is possible define a XLSX importation file which will look like the following:
+
+[[images/import_file.png]]
+
+In this example, we observe two hierarchy levels of entities, where entities' names are defined in columns 2 and 6 - as defined in the ```<relationships>``` tag in the XML file.
+
+For parent entities, there are two custom fields defined in ```<custom_information>```. One with a pre-defined id - in this case **Technology** and **linking** values are setted in columns 3 and 9 with the ```<value_column>``` tag - and one with a pre-defined value - in this case, referring to columns 4 and 8.
+
+Notice that it is not necessary to add redundant information, such as repeat for each row in the XLSX file the license of a parent once it has been defined before. 
