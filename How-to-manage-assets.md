@@ -4,75 +4,95 @@ Producers (see [[RISCOSS Platform]]) need to create the Entities to be analysed.
 
 In this example, there are 4 layers and 20 entities in our knowledge base.
 
-The assets management is centralised in the **Layer manager** menu.
+The assets management is centralised in the **Layers** and **Entities** pages inside the **Configure** menu
 
-[[images/UI/LayerManager_menu.png]]
+[[images/UI_webapp/configure_layers_entities.png]]
 
 # Step 1: Creating Layers
 RISCOSS can run risk assessment at different levels. Therefore, the first step is specifying your own organization structure, defining the different organisational units (layers) of analysis to be put under RISCOSS’ supervision. 
 RISCOSS uses as essential organizational unit the OSS Component, in the sense of the Product produced by an OSS Project to be adopted in any of the company's organizational units.
 
-Choosing **New layer** option from **Layer manager** menu and enter the layer’s name in the form that appears.
+Layers can be created from the **Layers management** page by entering the new layer's name and the layer's parent in the form that appears.
 
-[[images/UI/NewLayer.png]]
+[[images/UI_webapp/new_layer.png]]
 
-After clicking the **CREATE** button, you can add some details about the layer:
-* The parent-child relation to other existing layers (**child** field).
-* The survey URL to collect contextual data (**Data collection survey URL** field). Details in [[How to use LimeSurvey Questionnaires]].
-* The attributes that describes the entities belonging to this layer. Dragging field from the palette on the right (**Property definitions for entities in layer…** section).
+After clicking the **New layer** button, you can add/modify some details about the layer:
+* The layer name (**Name** field)
+* The parent-child relation to other existing layers (**Parent** field).
+* A description of the layer (**Description** field)
+* The layer information that describes the entities belonging to this layer (**Layer information** panel)
 
-[[images/UI/LayerEdit_form.png]]
+[[images/UI_webapp/edit_layer.png]]
 
-The layer is stored in the platform using **SAVE & VIEW** button at the bottom of the form.
-
-[[images/UI/Layer_form.png]]
+The layer is stored in the platform using the **Save** button below the description field. The layer can be deleted - if there are no restrictions such as the existence of associated entities - using the **Delete** button next to it.
 
 #Step 2: Creating Entities
 There are 3 options to create entities. The first 2 options are meant to create entities manually and the last one to import them from a file. 
 
-## Step 2.1: Start creating an Entity from the menu
+## Stet 2.1: Start creating an Entity from the Layer Management
 
-Choosing New entity option from Layer manager menu. This option opens a submenu containing all layers defined in the domain. Choose the corresponding layer.
+Choosing **Layers** from the **Configure** menu. The platform will show the list of all layers defined in the domain. Choosing a layer from the list will show the list of all entities defined in the domain associated to the selected layer.
 
-[[images/UI/LayerManager_NewEntity_menu.png]]
+[[images/UI_webapp/layer_list.png]]
 
-## Stet 2.1: Start creating an Entity from the Layer Index
+Enter the new entity name in the **Name** form field and click on the **New entity** button next to it to create the new entity.
 
-Chossing Layer index option from the Layer manager menu. The platform will show the list of all layers defined in the domain.
+## Step 2.2: Creating the new Entity from the Entity Management
+Enter the entity’s name in the form that appears and select the entity's layer from the list.
 
-[[images/UI/LayerIndex.png]]
+[[images/UI_webapp/new_entity.png]]
 
-Click on the **CREATE ENTITY** button next to the corresponding layer name.
+After clicking the **New entity** button, you can add/edit some details about the entity:
 
-## Step 2.2: Creating the new Entity and filling its data
-Enter the entity’s name in the form that appears.
+* The entity's layer (**Layer** field)
+* The entity's description (**Description** field)
+* Layer information values and parent/children relationships between entities (**Properties** tab panel)
+* The entity's custom information (**Custom information** tab panel)
+* Configuration of entity's data collectors (**Data collectors** tab panel)
+* The entity's collected data (**Data repository** tab panel)
+* A list of existing Risk Analysis Session in the domain associated to the entity (**Analysis Sessions*)
 
-[[images/UI/NewEntity.png]]
+[[images/UI_webapp/entity_info.png]]
 
-After clicking the CREATE button, you can add some details about the entity.
+The entity is stored in the platform using **Save** button below the **Description** field
 
-[[images/UI/EntityEdit_form.png]]
+## Step 2.3: Importing Entities
 
-The entity is stored in the platform using **SAVE & VIEW** button at the bottom of the form.
+A set of defined entities and its information can be imported using an XLSX file. This file collects the following information:
 
-At the bottom of the form, the data collectors can be configured (see Step 3).
+* Entities to be created
+* Relationships between entities
+* Custom information about the entities
 
-## Step 2.3: Inporting Entities
+An example of this XLSX file would look like the following:
 
-**Note**: The imported file can be customised using an xml file. Details about the configuration of the imported file in [[How to configure entities import file]]
+[[images/import_file.png]]
+
+Each row of this file defines a relationship between a parent entity and its children. Different columns are used to set custom information of each entity, according to the configuration file (see below).
+
+Clicking in the **Import entities** option inside the **Configure menu** will display a file navigator, from where the user will select the XLSX to be imported.
+
+[[images/UI_webapp/import_entities_menu.png]]
+
+Once the importation has finished, the application will be redirected to the **Entities management** page.
+
+**Note**: The imported file can be customised using an XML file. Details about the configuration of the imported file in [[How to configure entities import file]]
 
 # Step 3: Configuring Data Collectors for Entities
 
-In the Entity form (when the entity is created or edited), at the bottom there is the list of available data collectors. The available data collectors are those that have been configured in the system by a system administrator, and the parameters the user has to fill depend on the nature of the data collector.
+In the Entity Management page (when the entity is created or edited), there is a tab panel **Data collectors** with a list of available data collectors. The available data collectors are those that have been configured in the system by a system administrator, and the parameters the user has to fill depend on the nature of the data collector.
 
-The data collector is selected using the tick of the data collector, and depending on the data collector some configuration data is needed. Finally, the field Frequency is used to indicate when the data gathered by this data collector needs to be updated.
+The data collector is selected using the tick of the data collector, and depending on the data collector some configuration data is needed.
 
-[[images/UI/DataCollectors_config.png]]
+[[images/UI_webapp/data_collectors.png]]
 
 For example, the user is associating a Jira data collector that is able to retrieve bug tracking data from a JIRA system, and he has to provide the URI where this system is installed and the credentials for accessing to it.
 Once the entity is saved, the Data Collector Manager will start to schedule the data collectors associated to the different entities, and run them for populating the Risk Data Repository with risk data that can be then used when the actual risk analysis will be performed.
 
 #Step 4: Exploring Layers and Entities
-Layers and Entities can also be browsed by choosing the corresponding menu items in the **Layer manager** menu (i.e. Layer and Entity index).
+Layers and Entities can also be browsed by choosing the corresponding menu items in the **Configure** menu - **Layers** and **Entities**.
 
-[[images/UI/EntityIndex.png]]
+[[images/UI_webapp/layers.png]]
+
+[[images/UI_webapp/entities.png]]
+
