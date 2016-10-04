@@ -41,7 +41,7 @@ Notice that this configuration allows any number of hierarchy levels.
 
 ### Entities
 
-The **entities** block defines, for every entity in every row, which information needs to be imported and how it is displayed in the xlsx file.
+The **entities** block defines, for every entity in every row, which information needs to be imported and how it is displayed in the xlsx file. **Important**: The row for the first entity to be imported cannot be customised, the first entity must be placed in row number 7 (being the first row numbered as 1).
 
 Every information is defined as a ```<custom_field>``` which has three elements:
 
