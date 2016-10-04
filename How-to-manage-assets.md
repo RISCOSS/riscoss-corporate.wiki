@@ -68,7 +68,7 @@ An example of this XLSX file would look like the following:
 
 [[images/import_file.png]]
 
-Each row of this file defines a relationship between a parent entity and its children. Different columns are used to set custom information of each entity, according to the configuration file (see below).
+Each row of this file defines a relationship between a parent entity and its children. Different columns are used to set custom information of each entity, according to the configuration file (see below). **Note**: The first entity should be placed in row number 7 (being the first row number 1).
 
 Clicking in the **Import entities** option inside the **Configure menu** will display a file navigator, from where the user will select the XLSX to be imported.
 
