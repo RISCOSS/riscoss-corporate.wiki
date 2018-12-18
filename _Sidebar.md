@@ -3,10 +3,10 @@
 
 [[Frequently Asked Questions|FAQ]]<br>
 
-###Get Started
+### Get Started
 [[RISCOSS Platform]]<br>
 
-###Users
+### Users
 [[How to read analysis results]]<br>
 [[How to manage domains]]<br>
 [[How to manage assets]]<br>
@@ -15,7 +15,7 @@
 <br>
 [[How to configure entities import file]]<br>
 
-###Developers
+### Developers
 [[RISCOSS Architecture]]<br>
 
 [[How to contribute]]<br>
@@ -23,7 +23,7 @@
 [[How to build RISCOSS platform]]<br>
 [[How to deploy RISCOSS platform]]<br>
 
-###Others
+### Others
 [RISCOSS GithubAnalizer](https://github.com/RISCOSS/riscoss-githubanalyzer/wiki)<br>
 [Risk Data Collectors](https://github.com/RISCOSS/riscoss-data-collector/wiki)<br>
 [Risk Models](https://github.com/RISCOSS/riscoss-risk-modeling/wiki)<br>
