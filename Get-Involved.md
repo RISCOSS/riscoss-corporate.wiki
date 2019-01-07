@@ -6,11 +6,11 @@ There are several ways to contribute to RISCOSS project
 4. Contribute Code
 5. Contribute Models
 
-#Give us your feedback
+# Give us your feedback
 
 Use the feedback option in the public deployment or send us a an email to riscoss-feedback@essi.upc.edu
 
-#Testing
+# Testing
 
 Test new RISCOSS versions and report bugs opening issues in the corresponding GitHub repository. It is important to [report bugs correctly](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) giving the sufficient detail to reproduce them.
 
@@ -32,7 +32,7 @@ At some point, a (non-help for assistance) issue can be closed without include a
 1. **"duplicate"**: there are more than one issue concerning the same fact. In this case, the person closing the issue will include the reference of the issue that is kept as a comment (e.g. #13).
 2. **"invalid"** or **"wontfix"** if the issue is discarded. In this case, the person closing the issue will include the reason as a comment.
 
-#Documentation
+# Documentation
 
 If you think that something can be improved, open a issue in the corresponding GitHub repository.
 
@@ -46,7 +46,7 @@ In order to separate the contributions from the different developers groups (see
 
 All the repositories contain a `How to contribute` tutorial with specific instructions.
 
-#Contribute Models
+# Contribute Models
 Risk and goal modelers can contribute to the RISCOSS knowlegde base adding new risk and goal models to [`RISCOSS/riscoss-risk-modeling`](https://github.com/RISCOSS/riscoss-risk-modeling)
 
 riscoss-risk-modeling repository contains a [How to contribute](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/How%20to%20contribute) tutorial with specific instructions.
